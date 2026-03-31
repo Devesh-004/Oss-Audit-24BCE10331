@@ -20,7 +20,7 @@ This repository contains the shell scripts and supporting files for **The Open S
 ## Repository Structure
 
 ```
-oss-audit-[rollnumber]/
+oss-audit-24BCE10331/
 ├── script1_system_identity.sh      # System info & OS license display
 ├── script2_package_inspector.sh    # Package install check + philosophy
 ├── script3_disk_permission_auditor.sh  # Directory permissions & disk usage
